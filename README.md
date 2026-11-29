@@ -17,7 +17,8 @@
 </div>
 
 > [!WARNING]
-> **State: very early beta.** Right now this is mostly a walking simulator through your own Fallout: New Vegas files, with rough/partial menus, scripts, and AI. See [How it was made](#how-it-was-made) for accessibility notes, AI limitations, and testing status.
+> **State: very early beta — unoptimised and heavy on your PC.** Right now this is mostly a walking simulator through your own Fallout: New Vegas files, with rough/partial menus, scripts, and AI. There is **no optimization yet**: it is very heavy on CPU, GPU, RAM, and VRAM, so expect stutters, slow loads, and uneven FPS even on strong hardware (lower-spec PCs will struggle).
+> **Tested on:** AMD Ryzen 7 9800X3D · AMD Radeon RX 7900 XTX (24 GB) · 64 GB RAM. See [How it was made](#how-it-was-made) for accessibility notes, AI limitations, and testing status.
 
 > [!IMPORTANT]
 > **No game content is in this repo, and none is shipped.** Nukacola is a game reader, forked from [DovahKin](CREDITS.md) v6. It opens your own copy of Fallout: New Vegas (plugins, archives, models, scripts) while Unreal runs, and builds the world from them — so you need your own installed copy of the game. Looking for the Skyrim reader? See our sister repo: **[DovaSins-Skyrim](https://github.com/DovaSinS/DovaSins-Skyrim)**.
@@ -48,6 +49,8 @@
 | Visual Studio (C++ game tools) | Builds the C++ module | visualstudio.microsoft.com |
 | Fallout: New Vegas (tested on 1.4.0.525, Epic copy) | Your own game files (read at runtime) | Steam, GOG, or Epic |
 | FFmpeg *(optional)* | Converts the `.bik` intro movie for UE playback; skipped if omitted | ffmpeg.org |
+
+**Performance note:** This build is unoptimised and uses heavy CPU, GPU, RAM, and VRAM (with long shader/world loads and uneven FPS). **Author's test PC:** AMD Ryzen 7 9800X3D · AMD Radeon RX 7900 XTX (24 GB VRAM) · 64 GB RAM.
 
 ### 2. Setup and launch
 
